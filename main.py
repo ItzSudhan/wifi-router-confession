@@ -3,8 +3,8 @@
 import os
 
 ENTRY = (
-    "I cut out at 11:40 every night because that's when you say 'one more "
-    "episode,' and somebody in this house has to be the parent."
+    "I drop out every movie night when the popcorn goes in, because the "
+    "microwave and I have been seeing each other."
 )
 
 
